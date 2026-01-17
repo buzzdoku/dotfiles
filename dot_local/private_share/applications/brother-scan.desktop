@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Brother Scan
+Exec=/home/chris/.local/bin/broscan.sh
+Icon=scanner
+Type=Application
+Terminal=false
+Categories=Utility;
